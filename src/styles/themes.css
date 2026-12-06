@@ -1,0 +1,58 @@
+/* ─────────────────────────────────────────────────
+   UNSTUCK — Student Interface Theme
+   Lime / Cream / Black — Neo-brutalist retro style
+───────────────────────────────────────────────── */
+
+.theme-student {
+  --bg-primary:    #faf4e1;
+  --bg-secondary:  #f0e8c8;
+  --accent:        #c6f135;
+  --accent-dark:   #9ec200;
+  --text-primary:  #111111;
+  --text-muted:    #555555;
+  --border-color:  #111111;
+  --card-shadow:   3px 3px 0px #111111;
+  --radius-card:   4px;
+  --font-primary:  'Space Grotesk', sans-serif;
+}
+
+/* ─────────────────────────────────────────────────
+   UNSTUCK — Teacher Interface Theme
+   Ivory / Charcoal / Soft Pastels — Clean & spacious
+───────────────────────────────────────────────── */
+
+.theme-teacher {
+  --bg-primary:    #faf9f6;
+  --bg-secondary:  #f2efea;
+  --accent-pink:   #f7c5d0;
+  --accent-yellow: #fde98e;
+  --accent-sage:   #b8d8b0;
+  --accent-blue:   #a8cce4;
+  --text-primary:  #2c2c2c;
+  --text-muted:    #6b6b6b;
+  --border-color:  rgba(0,0,0,0.08);
+  --card-shadow:   0 2px 12px rgba(0,0,0,0.07);
+  --radius-card:   10px;
+  --sidebar-bg:    #2c2c2c;
+  --sidebar-text:  #e8e4dc;
+  --font-primary:  'DM Sans', sans-serif;
+}
+
+/* ─────────────────────────────────────────────────
+   UNSTUCK — Profile Interface Theme
+   White / Windows-blue / Retro desktop windows
+───────────────────────────────────────────────── */
+
+.theme-profile {
+  --bg-primary:    #ffffff;
+  --bg-secondary:  #f3f6fa;
+  --accent:        #0055cc;
+  --accent-light:  #3a85ff;
+  --text-primary:  #1a1a2e;
+  --text-muted:    #5a6a7a;
+  --border-color:  #0055cc;
+  --card-shadow:   0 0 0 2px #0055cc;
+  --radius-card:   2px;
+  --font-primary:  'Space Grotesk', sans-serif;
+  --font-mono:     'DM Mono', monospace;
+}
