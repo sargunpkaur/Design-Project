@@ -8,22 +8,33 @@ A collaborative academic doubt-solving platform for college students and teacher
 
 ## Getting Started
 
-```bash
-# Install dependencies
-npm install
+Clone the repository:
 
-# Start the development server
+```bash
+git clone https://github.com/sargunpkaur/Design-Project.git
+cd Design-Project
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Then open [http://localhost:5173](http://localhost:5173) in your browser.
+Open http://localhost:5173 in your browser.
 
 ---
 
 ## Tech Stack
 
 | Layer | Technology |
-|-------|-----------|
+|---|---|
 | Framework | React 19 + Vite 8 |
 | Language | JavaScript (ES Modules) |
 | Styling | Tailwind CSS v4 |
@@ -36,13 +47,19 @@ Then open [http://localhost:5173](http://localhost:5173) in your browser.
 ## Routes Implemented
 
 | Route | Description | Access Control |
-|-------|-------------|----------------|
-| `/` | Stage 1 Design System Preview & Overview | Public |
-| `/login` | Dedicated Login Page with Role & CAPTCHA | Public (redirects if already authenticated) |
-| `/signup` | Dedicated Signup Page with Strength Meter & Terms | Public (redirects if already authenticated) |
-| `/student` | Temporary Student Portal Placeholder (Stage 2) | Protected: Student role only |
-| `/teacher` | Temporary Teacher Portal Placeholder (Stage 2) | Protected: Teacher role only |
-| `*` | Custom 404 Not Found Page | Public |
+|---|---|---|
+| `/` | Design System Preview & Overview | Public |
+| `/login` | Login with Role Selection & CAPTCHA | Public |
+| `/signup` | Signup with Password Strength Meter & Terms | Public |
+| `/student` | Student Dashboard | Protected: Student |
+| `/student/profile` | Student Profile | Protected: Student |
+| `/student/questions` | Question Queue & Doubt-Solving | Protected: Student |
+| `/teacher` | Teacher Dashboard | Protected: Teacher |
+| `/teacher/questions` | Teacher Question Inbox | Protected: Teacher |
+| `/teacher/subjects` | Teacher Subject Management | Protected: Teacher |
+| `/teacher/resources` | Academic Resources | Protected: Teacher |
+| `/teacher/engagement` | Student Engagement | Protected: Teacher |
+| `/teacher/settings` | Teacher Settings | Protected: Teacher |
 
 ---
 
@@ -51,7 +68,7 @@ Then open [http://localhost:5173](http://localhost:5173) in your browser.
 UNSTUCK uses three deliberately distinct colour palettes — one per interface:
 
 | Interface | Palette | Aesthetic |
-|-----------|---------|-----------|
+|---|---|---|
 | **Student** | Lime `#c6f135` · Cream `#faf4e1` · Black `#111111` | Neo-brutalist retro community |
 | **Teacher** | Ivory `#faf9f6` · Charcoal `#2c2c2c` · Soft pastels | Professional, spacious, clean |
 | **Profile** | White `#ffffff` · Windows Blue `#0055cc` | Retro desktop, resume-like |
@@ -60,15 +77,31 @@ UNSTUCK uses three deliberately distinct colour palettes — one per interface:
 
 ## Development Stages
 
-- [x] **Stage 1** — Project setup, design system, preview landing page
-- [x] **Stage 2** — Authentication & role selection (Login, Signup, CAPTCHA, protected routes)
-- [ ] **Stage 3** — Student Dashboard (question feed, subject channels)
-- [ ] **Stage 4** — Ask / Answer question flow
-- [ ] **Stage 5** — Teacher Dashboard (doubt management, analytics)
-- [ ] **Stage 6** — Profile & onboarding pages
-- [ ] **Stage 7** — Supabase integration (auth + database)
-- [ ] **Stage 8** — Resources module
-- [ ] **Stage 9** — Polish, accessibility, performance
+- [x] **Stage 1** — Project setup, design system and preview landing page
+- [x] **Stage 2** — Authentication, role selection and protected routes
+- [x] **Stage 3** — Student onboarding, dashboard and profile
+- [x] **Stage 4** — Question queue, doubt-solving, answers and discussions
+- [x] **Stage 5** — Teacher onboarding, dashboard and question management
+- [x] **Stage 6** — Student and teacher profile management
+- [ ] **Stage 7** — Supabase integration (authentication and database)
+- [x] **Stage 8** — Academic resources module
+- [ ] **Stage 9** — Further accessibility, performance and UI refinements
+
+---
+
+## Current Implementation
+
+- Role-based student and teacher authentication.
+- Student onboarding and profile management.
+- Subject-wise academic question channels.
+- Question posting, searching, filtering and sorting.
+- Answers, discussions, upvotes and saved questions.
+- Teacher onboarding with course and section assignments.
+- Faculty responses and verified answers.
+- Academic resource sharing.
+- Teacher engagement and dashboard views.
+
+**Note:** The current prototype uses browser storage (`localStorage` and `sessionStorage`) for data persistence. Supabase integration is planned for a future stage.
 
 ---
 
